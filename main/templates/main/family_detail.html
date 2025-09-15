@@ -1,0 +1,42 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+<section class="py-5 text-white text-center" 
+         style="background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.pexels.com/photos/5257007/pexels-photo-5257007.jpeg') no-repeat center/cover;">
+  <div class="container">
+    <h1 class="fw-bold display-4">Family Insurance</h1>
+    <p class="lead">Protect your loved ones with Policy 360 Family Plans.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5 mb-4">
+        <img src="https://images.pexels.com/photos/5257007/pexels-photo-5257007.jpeg" 
+             class="img-fluid rounded shadow" alt="Family Insurance">
+      </div>
+      <div class="col-md-7">
+        <h2 class="fw-bold text-primary">Why Family Insurance?</h2>
+        <p>
+          Family Insurance ensures your entire household is protected under one plan. 
+          From medical emergencies to unexpected losses, our coverage keeps your family secure.
+        </p>
+        <h5 class="fw-bold mt-4">Coverage Includes:</h5>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">✔ Health & hospitalization</li>
+          <li class="list-group-item">✔ Accident & disability support</li>
+          <li class="list-group-item">✔ Financial security for dependents</li>
+        </ul>
+        <div class="mt-4">
+          <a href="{% url 'contact' %}" class="btn btn-primary btn-lg">Get Family Quote</a>
+          <a href="{% url 'services' %}" class="btn btn-outline-secondary btn-lg">Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+

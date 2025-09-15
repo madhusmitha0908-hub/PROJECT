@@ -1,0 +1,41 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+<section class="py-5 text-white text-center" 
+         style="background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.pexels.com/photos/6129681/pexels-photo-6129681.jpeg') no-repeat center/cover;">
+  <div class="container">
+    <h1 class="fw-bold display-4">Health Insurance</h1>
+    <p class="lead">Stay protected with Policy 360’s healthcare coverage.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5 mb-4">
+        <img src="https://images.pexels.com/photos/6129681/pexels-photo-6129681.jpeg" 
+             class="img-fluid rounded shadow" alt="Health Insurance">
+      </div>
+      <div class="col-md-7">
+        <h2 class="fw-bold text-primary">Why Health Insurance?</h2>
+        <p>
+          Medical costs are rising daily. Our health plans cover hospitalization, 
+          critical illness, medicines, and diagnostic expenses for you and your family.
+        </p>
+        <h5 class="fw-bold mt-4">Coverage Includes:</h5>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">✔ Cashless hospitalization</li>
+          <li class="list-group-item">✔ Critical illness coverage</li>
+          <li class="list-group-item">✔ Regular health check-ups</li>
+        </ul>
+        <div class="mt-4">
+          <a href="{% url 'contact' %}" class="btn btn-success btn-lg">Get Health Quote</a>
+          <a href="{% url 'services' %}" class="btn btn-outline-secondary btn-lg">Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+
+
+<!-- Hero Section -->
+<section class="d-flex align-items-center text-white"
+         style="height: 90vh; 
+                background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.unsplash.com/photo-1521791136064-7986c2920216') 
+                no-repeat center center/cover;">
+  <div class="container text-center">
+    <h1 class="fw-bold display-4">Protecting What Matters Most</h1>
+    <p class="lead mt-3">Your trusted partner in Family, Health, Business, Home, Vehicle & Travel Insurance</p>
+    <div class="mt-4">
+      <a href="{% url 'services' %}" class="btn btn-warning btn-lg me-2">Explore Services</a>
+      <a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary">Why Choose Policy 360?</h2>
+    <div class="row g-4 mt-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-shield-lock display-4 text-primary"></i>
+            <h5 class="mt-3">Trusted Security</h5>
+            <p>We provide reliable protection for your life, assets, and future.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-people display-4 text-primary"></i>
+            <h5 class="mt-3">Customer Focused</h5>
+            <p>Tailored insurance policies to meet your unique needs and priorities.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+          <div class="card-body">
+            <i class="bi bi-trophy display-4 text-primary"></i>
+            <h5 class="mt-3">Award Winning</h5>
+            <p>Recognized as a top insurance provider for excellence in service.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

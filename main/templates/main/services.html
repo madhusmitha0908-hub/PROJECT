@@ -1,0 +1,98 @@
+
+{% extends 'main/base.html' %}
+{% block content %}
+
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h1 class="fw-bold">Our Insurance Services</h1>
+    <p class="lead">Choose from a wide range of insurance plans tailored to your needs.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row services-row">
+
+      <!-- Family Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg" 
+               class="card-img-top" alt="Family Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Family Insurance</h5>
+            <p class="card-text">Comprehensive coverage to keep your loved ones safe and secure.</p>
+            <a href="{% url 'family_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Health Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/7578806/pexels-photo-7578806.jpeg" 
+               class="card-img-top" alt="Health Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Health Insurance</h5>
+            <p class="card-text">Affordable medical coverage with access to trusted hospitals and care.</p>
+            <a href="{% url 'health_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg" 
+               class="card-img-top" alt="Home Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Home Insurance</h5>
+            <p class="card-text">Protect your home and valuables with reliable and flexible plans.</p>
+            <a href="{% url 'home_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Travel Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg" 
+               class="card-img-top" alt="Travel Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Travel Insurance</h5>
+            <p class="card-text">Stay safe on your domestic and international journeys with peace of mind.</p>
+            <a href="{% url 'travel_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vehicle Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg" 
+               class="card-img-top" alt="Vehicle Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Vehicle Insurance</h5>
+            <p class="card-text">Reliable coverage for your cars and two-wheelers against risks.</p>
+            <a href="{% url 'vehicle_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Business Insurance -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow service-card">
+          <img src="https://images.pexels.com/photos/3183171/pexels-photo-3183171.jpeg" 
+               class="card-img-top" alt="Business Insurance">
+          <div class="card-body">
+            <h5 class="card-title">Business Insurance</h5>
+            <p class="card-text">Secure your business against risks, liabilities, and challenges.</p>
+            <a href="{% url 'business_detail' %}" class="btn btn-dark">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

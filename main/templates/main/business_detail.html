@@ -1,0 +1,41 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+<section class="py-5 text-white text-center" 
+         style="background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg') no-repeat center/cover;">
+  <div class="container">
+    <h1 class="fw-bold display-4">Business Insurance</h1>
+    <p class="lead">Protect your company with Policy 360 Business Solutions.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5 mb-4">
+        <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg" 
+             class="img-fluid rounded shadow" alt="Business Insurance">
+      </div>
+      <div class="col-md-7">
+        <h2 class="fw-bold text-primary">Why Business Insurance?</h2>
+        <p>
+          Running a business involves risks — from property damage to employee liabilities. 
+          Our business plans safeguard your company, assets, and workforce.
+        </p>
+        <h5 class="fw-bold mt-4">Coverage Includes:</h5>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">✔ Property & fire insurance</li>
+          <li class="list-group-item">✔ Employee liability protection</li>
+          <li class="list-group-item">✔ Business interruption cover</li>
+        </ul>
+        <div class="mt-4">
+          <a href="{% url 'contact' %}" class="btn btn-warning btn-lg">Get Business Quote</a>
+          <a href="{% url 'services' %}" class="btn btn-outline-secondary btn-lg">Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+<section class="py-5 text-white text-center" 
+         style="background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg') no-repeat center/cover;">
+  <div class="container">
+    <h1 class="fw-bold display-4">Vehicle Insurance</h1>
+    <p class="lead">Drive safe with Policy 360 Vehicle Insurance.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5 mb-4">
+        <img src="https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg" 
+             class="img-fluid rounded shadow" alt="Vehicle Insurance">
+      </div>
+      <div class="col-md-7">
+        <h2 class="fw-bold text-primary">Why Vehicle Insurance?</h2>
+        <p>
+          Accidents and damages can happen anytime. Our vehicle insurance covers 
+          repair costs, theft, third-party liability, and personal accident protection.
+        </p>
+        <h5 class="fw-bold mt-4">Coverage Includes:</h5>
+        <ul class="list-group list-group-flush mb-3">
+          <li class="list-group-item">✔ Accident damage repair</li>
+          <li class="list-group-item">✔ Theft & fire protection</li>
+          <li class="list-group-item">✔ Third-party liability cover</li>
+        </ul>
+        <div class="mt-4">
+          <a href="{% url 'contact' %}" class="btn btn-dark btn-lg">Get Vehicle Quote</a>
+          <a href="{% url 'services' %}" class="btn btn-outline-secondary btn-lg">Back</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
